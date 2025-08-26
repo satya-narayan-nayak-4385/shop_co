@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+.padding {
+  padding-left: 400px;
+  padding-right: 400px;
+}
+
+@media (max-width: 1024px) {
+  .padding {
+    padding-left: 200px;
+    padding-right: 200px;
+  }
+}
+
+@media (max-width: 640px) {
+  .padding {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .grid-shop {
+    display: grid;
+  }
+}
